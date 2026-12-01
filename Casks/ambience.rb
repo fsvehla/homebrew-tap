@@ -1,6 +1,6 @@
 cask "ambience" do
-  version "0.2.2"
-  sha256 "3481e2251fc4d2258fbf271f7e26fa1a12fc9cc5aadcfd2aa810126d9188b4aa"
+  version "0.3.0"
+  sha256 "d40dfaee1fe5b1106c24f10444d90930622553e5e1a14710cc1ed5ad331583ee"
 
   url "https://github.com/fsvehla/bgm-audio/releases/download/v#{version}/Ambience-#{version}-macos.zip"
   name "Ambience"
